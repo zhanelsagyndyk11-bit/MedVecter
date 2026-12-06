@@ -4,7 +4,7 @@
 
 [Интерактивті прототипті ашу](https://www.figma.com/proto/6XIHDyumgNlW5DOXyWCgHx?node-id=46-60&starting-point-node-id=46%3A60) · [Figma жобасы](https://www.figma.com/design/6XIHDyumgNlW5DOXyWCgHx)
 
-![MedVector басты беті](screenshots/home.png)
+![MedVector басты беті](home.png)
 
 ## Жоба туралы
 
@@ -30,75 +30,75 @@ MedVector — медициналық ақпаратты жүйелеу, қызм
 
 ### Басты бет
 
-![Басты бет](screenshots/home.png)
+![Басты бет](home.png)
 
 ### Жүйеге кіру
 
-![Жүйеге кіру](screenshots/login.png)
+![Жүйеге кіру](login.png)
 
 ### Тіркелу
 
-![Тіркелу](screenshots/register.png)
+![Тіркелу](register.png)
 
 ### Профиль және баптаулар
 
-![Профиль және баптаулар](screenshots/settings.png)
+![Профиль және баптаулар](settings.png)
 
 ### Медициналық жазбалар, іздеу және сүзгілеу
 
-![Медициналық жазбалар, іздеу және сүзгілеу](screenshots/records.png)
+![Медициналық жазбалар, іздеу және сүзгілеу](records.png)
 
 ### Жаңа жазба қосу
 
-![Жаңа жазба қосу](screenshots/add.png)
+![Жаңа жазба қосу](add.png)
 
 ### Нұсқаларды салыстыру
 
-![Нұсқаларды салыстыру](screenshots/compare.png)
+![Нұсқаларды салыстыру](compare.png)
 
 ### Статистика
 
-![Статистика](screenshots/stats.png)
+![Статистика](stats.png)
 
 ### Медициналық қызметтер
 
-![Медициналық қызметтер](screenshots/hub.png)
+![Медициналық қызметтер](hub.png)
 
 ### Дәрігер мамандығын таңдау
 
-![Дәрігер мамандығын таңдау](screenshots/special.png)
+![Дәрігер мамандығын таңдау](special.png)
 
 ### Күн мен уақытты таңдау
 
-![Күн мен уақытты таңдау](screenshots/time.png)
+![Күн мен уақытты таңдау](time.png)
 
 ### Жазылуды растау
 
-![Жазылуды растау](screenshots/confirm.png)
+![Жазылуды растау](confirm.png)
 
 ### Электрондық талон
 
-![Электрондық талон](screenshots/ticket.png)
+![Электрондық талон](ticket.png)
 
 ### Талдау нәтижелері
 
-![Талдау нәтижелері](screenshots/labs.png)
+![Талдау нәтижелері](labs.png)
 
 ### Электрондық пошта
 
-![Электрондық пошта](screenshots/email.png)
+![Электрондық пошта](email.png)
 
 ### Әрекеттер тарихы
 
-![Әрекеттер тарихы](screenshots/history.png)
+![Әрекеттер тарихы](history.png)
 
 ### ЖИ-көмекші
 
-![ЖИ-көмекші](screenshots/ai_start.png)
+![ЖИ-көмекші](ai_start.png)
 
 ### ЖИ-көмекшінің жауап үлгісі
 
-![ЖИ-көмекшінің жауап үлгісі](screenshots/ai_answer.png)
+![ЖИ-көмекшінің жауап үлгісі](ai_answer.png)
 
 ## Техникалық күйі
 
